@@ -1,5 +1,3 @@
-from main import log_calls
-
 def create_level_filter(level):
     '''
     Замыкание: выбирает вызовы определённого уровня
