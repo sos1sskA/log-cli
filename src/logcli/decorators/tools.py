@@ -7,7 +7,7 @@ def log_calls(func):
     @wraps(func)
     def wrapper(*args, **kwargs):
         result = func(*args, **kwargs)
-        print(f"[log] {func.__name__}(args={args}, kwargs={kwargs}) -> {result}\n")
+        logger.debug(f"[log] {func.__name__}(args={args}, kwargs={kwargs}) -> {result}\n")
         return result
     return wrapper
 
