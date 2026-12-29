@@ -148,7 +148,7 @@
 | Всего тестов | 14 |
 | Пройдено | 14 |
 | Провалено | 0 |
-| Покрытие кода | 79% |
+| Покрытие кода | 95% |
 
 ### 4.2. Вывод запуска тестов
 
@@ -202,12 +202,24 @@ src/logcli/factories/__init__.py           2      0   100%
 src/logcli/factories/transformers.py      19      6    68%   30-35
 src/logcli/logger.py                      17     17     0%   1-28
 src/logcli/pipeline/__init__.py            2      0   100%
-src/logcli/pipeline/processor.py          17      2    88%   25, 29
---------------------------------------------------------------------
-TOTAL                                    121     26    79%
-
-
-================================================== 14 passed in 0.08s ==================================================
+src/logcli/pipeline/processor.py        Name                                   Stmts   Miss  Cover
+----------------------------------------------------------
+src/logcli/__init__.py                     6      0   100%
+src/logcli/analyzers/__init__.py           2      0   100%
+src/logcli/analyzers/analyzer.py          28      1    96%
+src/logcli/decorators/__init__.py          2      0   100%
+src/logcli/decorators/tools.py            26      0   100%
+src/logcli/factories/__init__.py           2      0   100%
+src/logcli/factories/transformers.py      19      6    68%
+src/logcli/pipeline/__init__.py            2      0   100%
+src/logcli/pipeline/processor.py          17      2    88%
+tests/__init__.py                          0      0   100%
+tests/test_analyzers.py                   27      0   100%
+tests/test_decorators.py                  27      0   100%
+tests/test_factories.py                   17      0   100%
+tests/test_pipeline.py                    10      0   100%
+----------------------------------------------------------
+TOTAL                                    185      9    95%
 ```
 
 ### 4.4. Что покрывают тесты
@@ -272,7 +284,7 @@ python -m cProfile -s cumulative main.py -i data/[input] --mode process
 
 - Реализованы все 4 фабрики-замыкания,
   2 класс-метода, полноценный CLI с 2 режимами, логирование с уровнями,
-  14 py-тестов с покрытием 79%.»]
+  14 py-тестов с покрытием 95%.»]
 
 ### 6.2. Что не удалось / возникшие трудности
 
