@@ -1,3 +1,6 @@
+import logging
+logger = logging.getLogger("logcli.pipeline")
+
 class LogPipeline:
     '''
     Класс-конвейер, который последовательно применяет фильтры
@@ -12,9 +15,9 @@ class LogPipeline:
         logs = log_calls
         for f in self._filters:
             logs = f(logs)
-            print(f"[{f.__name__}] -> осталось {len(logs)}")
+            logger.debug("[%s] -> осталось %d", f.__name__, len(logs))
             for line in logs:
-                print("   ", line)
+                logger.debug("    %s", line)
         return logs
 
     def __len__(self):
