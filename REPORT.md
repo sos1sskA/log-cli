@@ -133,9 +133,9 @@
 | `--output` | `-o` | `str` | путь к выходному файлу |
 | `--mode` | `-m` | `str` | режим работы (`process`/`analyze`) |
 | `--verbose` | `-v` | флаг | подробный вывод |
-| `level_filter` | — | str | фильтр по уровню |
-| `status_filter` | — | int | фильтр по статусу |
-| `path_filter` | - | str | фильтр по пути |
+| `level_filter` | -l | str | фильтр по уровню |
+| `status_filter` | -s | int | фильтр по статусу |
+| `path_filter` | -p | str | фильтр по пути |
 
 ---
 
