@@ -1,4 +1,7 @@
+import logging
 from functools import wraps
+
+logger = logging.getLogger("logcli.decorators")
 
 def log_calls(func):
     '''
@@ -7,7 +10,7 @@ def log_calls(func):
     @wraps(func)
     def wrapper(*args, **kwargs):
         result = func(*args, **kwargs)
-        logger.debug(f"[log] {func.__name__}(args={args}, kwargs={kwargs}) -> {result}\n")
+        logger.debug(f"[log] {func.__name__}(args={args}, kwargs={kwargs}) -> {result}")
         return result
     return wrapper
 
